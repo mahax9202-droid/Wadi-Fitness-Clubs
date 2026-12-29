@@ -33,3 +33,8 @@
 - Measured expected cost and savings.
 - Random seed: 42.
 - Documented limitations and responsible-use considerations.
+
+##
+- SDAIA Academy: https://github.com/SDAIAAcademy
+
+- Course Resources: https://github.com/SDAIAAcademy/ae-201
